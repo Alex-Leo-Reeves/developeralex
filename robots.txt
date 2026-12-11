@@ -1,0 +1,8 @@
+# robots.txt for https://developeralexd1.netlify.app
+#
+# A static portfolio: every document is public.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://developeralexd1.netlify.app/sitemap.xml
