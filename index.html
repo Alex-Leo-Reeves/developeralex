@@ -7,7 +7,7 @@
     <meta name="robots" content="index, follow" />
     <meta name="googlebot" content="index, follow" />
     <link rel="canonical" href="https://developeralexd1.netlify.app/" />
-    <meta name="description" content="Ozegbe Mike Isioma builds mobile and web products, including Colette AI, Colette Hosting on colettes.app, Rocca DCO Filesystem, NovelApp, Wondy Study Toolkit, and the Whot Project." />
+    <meta name="description" content="Ozegbe Mike Isioma builds mobile and web products, including Colette AI, Colette Hosting on colettes.app, Colette Mail on mails.colettes.app, A Friend on WhatsApp at afriend.colettes.app, Rocca DCO Filesystem, NovelApp, Wondy Study Toolkit, and the Whot Project." />
     <meta name="author" content="Ozegbe Mike Isioma" />
     <meta name="theme-color" content="#07131b" />
     <meta property="og:title" content="Ozegbe Mike Isioma | Builder of Apps, Websites, and Games" />
@@ -16,6 +16,27 @@
     <link rel="icon" href="logo.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="me" href="https://github.com/Alex-Leo-Reeves">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://developeralexd1.netlify.app/",
+        "name": "Ozegbe Mike Isioma — Developer portfolio",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Ozegbe Mike Isioma",
+          "url": "https://developeralexd1.netlify.app/",
+          "jobTitle": "Software developer",
+          "sameAs": [
+            "https://github.com/Alex-Leo-Reeves",
+            "https://t.me/developeralexd1",
+            "https://colettes.app",
+            "https://mails.colettes.app",
+            "https://afriend.colettes.app"
+          ]
+        }
+      }
+    </script>
 </head>
 
 <body>
@@ -43,7 +64,7 @@
                     <p class="eyebrow">Mobile-first, web-ready, shareable</p>
                     <h1>Hi, I'm Ozegbe Mike Isioma — I build practical apps, websites, and digital products.</h1>
                     <p class="hero-text">
-                        I design and ship apps, websites, and real-time experiences. My recent projects include Colette AI, Colette Hosting on colettes.app, Rocca DCO Filesystem, Chaperlyloom, NovelApp, Wondy Study Toolkit, and the Whot Project, with a focus on useful products that feel polished on both mobile and PC.
+                        I design and ship apps, websites, and real-time experiences. My recent projects include Colette AI, Colette Hosting on colettes.app, Colette Mail on mails.colettes.app, A Friend on WhatsApp at afriend.colettes.app, Rocca DCO Filesystem, Chaperlyloom, NovelApp, Wondy Study Toolkit, and the Whot Project, with a focus on useful products that feel polished on both mobile and PC.
                     </p>
                     <div class="hero-actions">
                         <a class="button button-primary" href="#works">See my work</a>
@@ -142,6 +163,35 @@
                             <a href="https://t.me/developeralexd1" target="_blank" rel="noopener noreferrer">Telegram</a>
                             <a href="https://wa.me/2348071229801" target="_blank" rel="noopener noreferrer">WhatsApp</a>
                             <a href="https://github.com/Alex-Leo-Reeves" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="work-card work-card-primary">
+                        <div class="work-header">
+                            <span class="work-tag">Live product</span>
+                            <span class="work-meta">mails.colettes.app</span>
+                        </div>
+                        <h3>Colette Mail</h3>
+                        <p>
+                            Hosted email for every site published on Colette Hosting. Each site gets a real mailbox at <strong>&lt;slug&gt;@mails.colettes.app</strong>, with inbox and sent folders, unread counts, threaded replies, and a daily sending budget per mailbox, all inside the Colette portal. Outbound mail is sent as the site through Resend with SPF, DKIM and DMARC in place; inbound mail arrives by Resend&rsquo;s <code>email.received</code> webhook for site mailboxes and a Cloudflare Email Worker for the private <strong>mike@colettes.app</strong> inbox, parsed and stored in Supabase so history outlives the provider&rsquo;s 30-day copy. The From line is rebuilt server-side and inbound HTML is never rendered.
+                        </p>
+                        <div class="work-links">
+                            <a href="https://mails.colettes.app" target="_blank" rel="noopener noreferrer">Open Colette Mail</a>
+                            <a href="https://coletteai.netlify.app/hosting/mail" target="_blank" rel="noopener noreferrer">Mail in the portal</a>
+                        </div>
+                    </article>
+
+                    <article class="work-card work-card-primary">
+                        <div class="work-header">
+                            <span class="work-tag">Live product</span>
+                            <span class="work-meta">afriend.colettes.app</span>
+                        </div>
+                        <h3>A Friend</h3>
+                        <p>
+                            Colette AI on WhatsApp. Register your number once, link your Colette account, and text her like a person: fast replies, your Colette memory, voice notes, photos and drawings, with nothing to install. Your first message proves the number is yours before she answers, one number maps to one account, and you can unlink it in the portal at any time.
+                        </p>
+                        <div class="work-links">
+                            <a href="https://afriend.colettes.app" target="_blank" rel="noopener noreferrer">Open A Friend</a>
                         </div>
                     </article>
 
